@@ -3,10 +3,10 @@
 Before installing Cronboard, make sure `cron` is available on your machine:
 
 ```bash
-where crontab
+command -v crontab
 ```
 
-If this command returns an error saying `cron` is not installed, install it through your system's package manager first. Cronboard only manages existing crontabs; it does not replace the system cron daemon.
+If this command prints nothing, `crontab` was not found. Install `cron` through your system's package manager first. Cronboard only manages existing crontabs; it does not replace the system cron daemon.
 
 ---
 
